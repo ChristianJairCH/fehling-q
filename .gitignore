@@ -1,0 +1,23 @@
+.Rproj.user
+.Rhistory
+.RData
+.Ruserdata
+gh-pages-init.txt
+/.quarto/
+**/*.quarto_ipynb
+
+# Salida de Quarto
+_site/
+public/
+_index_files/
+
+# Archivos temporales de Quarto
+.quarto/
+index.log
+index.tex
+
+# Otros generados
+*.html
+*.pdf
+*.docx
+.positai
